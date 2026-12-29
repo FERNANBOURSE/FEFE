@@ -9,6 +9,12 @@
   "theme_color": "#02131f",
   "icons": [
     {
+      "src": "nouveau%20icone.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
       "src": "T%C3%A9l%C3%A9charger%20le%20logo%20FERNANBOURSE%20512%20%C3%97%20512.png",
       "sizes": "512x512",
       "type": "image/png",
