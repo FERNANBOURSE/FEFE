@@ -1,0 +1,17 @@
+{
+  "name": "FERNANBOURSE",
+  "short_name": "FERNANBOURSE",
+  "description": "Application boursière de Félix",
+  "start_url": "/FEFE/",
+  "scope": "/FEFE/",
+  "display": "standalone",
+  "background_color": "#02131f",
+  "theme_color": "#02131f",
+  "icons": [
+    {
+      "src": "NV%20logo.png",
+      "sizes": "400x205",
+      "type": "image/png"
+    }
+  ]
+}
